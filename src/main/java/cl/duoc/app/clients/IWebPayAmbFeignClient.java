@@ -6,7 +6,7 @@ import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 
-@FeignClient(name = "svc-webpay-amb", url = "http://localhost:8080")
+@FeignClient(name = "svc-webpay-amb", url = "http://localhost:8282")
 public interface IWebPayAmbFeignClient {
 
     @PostMapping("/init-transaction")
